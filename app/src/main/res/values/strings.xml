@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kalender Nusantara</string>
+    <string name="tab_calendar">Kalender</string>
+    <string name="tab_events">Agenda</string>
+    <string name="tab_calculator">Kalkulator</string>
+    <string name="action_today">Hari Ini</string>
+    <string name="action_add_note">Tambah Catatan</string>
+    <string name="widget_label">Kalender Nusantara</string>
+    <string name="widget_description">Menampilkan tanggal Masehi, Hijriah, Pasaran Jawa, dan agenda hari ini.</string>
+    <string name="widget_refresh">Perbarui widget</string>
+</resources>

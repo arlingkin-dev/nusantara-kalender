@@ -1,0 +1,8 @@
+{
+  "name": "Kalender Nusantara",
+  "description": "Aplikasi kalender Indonesia ala MIUI 12 dengan penanggalan Masehi, Hijriah, Pasaran Jawa & Wuku, daftar Hari Libur Nasional & catatan pribadi offline, serta Kalkulator Tanggal lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
